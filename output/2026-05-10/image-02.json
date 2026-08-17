@@ -1,0 +1,30 @@
+[
+  {
+    "id": "90347525-47d9-435a-ad91-1a677a5925f2",
+    "status": "completed",
+    "display_name": "GPT Image 2",
+    "job_set_type": "imagegen_2_0",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/hf_20260510_074201_90347525-47d9-435a-ad91-1a677a5925f2.png",
+    "created_at": 1778398921.582887,
+    "params": {
+      "width": 1520,
+      "height": 2688,
+      "prompt": "Luxury editorial watch brand image for a premium AP-style chronograph placed on dark walnut desk with leather notebook and brushed steel pen, modern executive environment, soft window key light with subtle fill, ultra-detailed dial readability and bracelet texture, professional commercial photography, high-end color grading, no people, no UGC, no logos added, no text.",
+      "medias": [
+        {
+          "data": {
+            "id": "a5cdbabf-15b6-4d84-937c-1239e8702201",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/a5cdbabf-15b6-4d84-937c-1239e8702201.png",
+            "type": "media_input"
+          },
+          "role": "image"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "quality": "high",
+      "resolution": "2k",
+      "model": "videotape-alpha",
+      "reference_elements": []
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "98272e83-390a-4715-90fc-75bbdc441093",
+    "status": "completed",
+    "display_name": "GPT Image 2",
+    "job_set_type": "imagegen_2_0",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/hf_20260510_073939_98272e83-390a-4715-90fc-75bbdc441093.png",
+    "created_at": 1778398779.020267,
+    "params": {
+      "width": 1520,
+      "height": 2688,
+      "prompt": "Professional luxury product campaign photo of an Audemars Piguet style wristwatch on matte black stone pedestal in a high-end studio environment, precision metal brushing and sapphire reflections preserved, cinematic rim lighting, controlled specular highlights, premium Swiss horology advertising aesthetic, ultra-clean background gradient charcoal to graphite, shallow depth of field, 85mm product lens look, no people, no UGC, no text overlays.",
+      "medias": [
+        {
+          "data": {
+            "id": "3441796a-fac1-42d4-be8c-cb59620eb3ae",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/3441796a-fac1-42d4-be8c-cb59620eb3ae.png",
+            "type": "media_input"
+          },
+          "role": "image"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "quality": "high",
+      "resolution": "2k",
+      "model": "videotape-alpha",
+      "reference_elements": []
+    }
+  }
+]

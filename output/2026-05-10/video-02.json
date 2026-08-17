@@ -1,0 +1,38 @@
+[
+  {
+    "id": "8fb63ac6-21b8-4cf1-9b25-3abd5a399719",
+    "status": "completed",
+    "display_name": "Seedance 2.0",
+    "job_set_type": "seedance_2_0",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/hf_20260510_075021_8fb63ac6-21b8-4cf1-9b25-3abd5a399719.mp4",
+    "created_at": 1778399421.467445,
+    "params": {
+      "width": 768,
+      "height": 1344,
+      "prompt": "High-fashion automotive noir sequence, deep blacks and rich red accents, maintain car proportions exactly, smooth gimbal movement mixed with fast tracking passes, atmospheric urban night environment with wet asphalt reflections, cinematic lens breathing, controlled film grain, premium ad-spot energy, final locked hero frame with dramatic headlight glow.",
+      "genre": "noir",
+      "medias": [
+        {
+          "data": {
+            "id": "b9b17ca5-9af3-4066-a7f4-7e16f3f6984d",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/b9b17ca5-9af3-4066-a7f4-7e16f3f6984d.mp4",
+            "type": "video_input"
+          },
+          "role": "video"
+        }
+      ],
+      "duration": 8,
+      "resolution": "720p",
+      "aspect_ratio": "9:16",
+      "generate_audio": true,
+      "multi_shots": false,
+      "multi_shot_mode": "custom",
+      "multi_prompt": [],
+      "speedramp": "auto",
+      "reference_elements": [],
+      "prompt_language": "en",
+      "mode": "std",
+      "model": "seedance_2_0"
+    }
+  }
+]

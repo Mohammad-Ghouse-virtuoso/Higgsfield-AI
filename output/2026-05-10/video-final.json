@@ -1,0 +1,38 @@
+[
+  {
+    "id": "4c6e8eb5-2393-40af-b1e3-ae50c1ae6acd",
+    "status": "completed",
+    "display_name": "Seedance 2.0",
+    "job_set_type": "seedance_2_0",
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/hf_20260510_075923_4c6e8eb5-2393-40af-b1e3-ae50c1ae6acd.mp4",
+    "created_at": 1778399963.722409,
+    "params": {
+      "width": 768,
+      "height": 1344,
+      "prompt": "Professional automotive commercial sequence of a red supercar driving smoothly through a modern coastal city at sunset, clean cinematic camera movement, realistic reflections on bodywork, tasteful motion blur, premium luxury ad style, no crash, no violence, no people close-up, elegant final hero shot.",
+      "genre": "drama",
+      "medias": [
+        {
+          "data": {
+            "id": "68d4d94b-7551-4c46-9f5a-81c0e39d218a",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CzeNQWTwpV5OcYl8b2NUMz2Qdm/68d4d94b-7551-4c46-9f5a-81c0e39d218a.mp4",
+            "type": "video_input"
+          },
+          "role": "video"
+        }
+      ],
+      "duration": 8,
+      "resolution": "720p",
+      "aspect_ratio": "9:16",
+      "generate_audio": true,
+      "multi_shots": false,
+      "multi_shot_mode": "custom",
+      "multi_prompt": [],
+      "speedramp": "auto",
+      "reference_elements": [],
+      "prompt_language": "en",
+      "mode": "std",
+      "model": "seedance_2_0"
+    }
+  }
+]
